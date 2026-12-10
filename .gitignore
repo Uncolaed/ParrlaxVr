@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+models/*.task
+models/*.download
+*.log
+config.local.json
+Results/*.csv
+Paper.pdf

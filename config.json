@@ -1,0 +1,17 @@
+{
+  "window_px": null,
+  "display_index": 0,
+  "camera_index": null,
+  "camera_focal_px": null,
+  "fullscreen": null,
+  "auto_calibrate": true,
+  "show_preview": true,
+  "calibration": {
+    "camera_x_m": 0.0,
+    "camera_y_m": 0.17,
+    "camera_z_m": 0.0,
+    "screen_width_m": 0.53,
+    "screen_height_m": 0.30,
+    "nominal_eye_distance_m": 0.60
+  }
+}
